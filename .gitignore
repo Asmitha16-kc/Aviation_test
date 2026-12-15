@@ -7,3 +7,8 @@ __pycache__/
 test-results/
 .env
 .auth/
+Aviation_test/
+venv/
+.venv/
+.auth/
+__pycache__/
